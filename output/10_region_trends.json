@@ -1,0 +1,47 @@
+{
+  "Днепро-Слобідський": {
+    "mean_profit": 7905.02,
+    "slope_per_month": 1088.49,
+    "slope_pct": 13.77,
+    "r2": 0.2363,
+    "dec_minus_jan": 13653.71,
+    "best_month": 3,
+    "worst_month": 2
+  },
+  "Західний": {
+    "mean_profit": 7309.7,
+    "slope_per_month": 488.61,
+    "slope_pct": 6.684,
+    "r2": 0.1056,
+    "dec_minus_jan": 5881.26,
+    "best_month": 3,
+    "worst_month": 2
+  },
+  "Південний": {
+    "mean_profit": 5877.95,
+    "slope_per_month": 480.26,
+    "slope_pct": 8.171,
+    "r2": 0.1502,
+    "dec_minus_jan": 8067.9,
+    "best_month": 3,
+    "worst_month": 2
+  },
+  "Схід": {
+    "mean_profit": 700.22,
+    "slope_per_month": 79.85,
+    "slope_pct": 11.403,
+    "r2": 0.0962,
+    "dec_minus_jan": 987.68,
+    "best_month": 8,
+    "worst_month": 2
+  },
+  "Центральний": {
+    "mean_profit": 9286.36,
+    "slope_per_month": 870.8,
+    "slope_pct": 9.377,
+    "r2": 0.2259,
+    "dec_minus_jan": 12188.43,
+    "best_month": 3,
+    "worst_month": 2
+  }
+}

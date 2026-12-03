@@ -1,0 +1,37 @@
+{
+  "data": {
+    "rows_raw": 27798,
+    "rows_used_plus_stop": 27798,
+    "unmapped_rows": 0,
+    "profit_total": 372951.0,
+    "monthly_sum_abs_diff": 0.0,
+    "region_sum_abs_diff": 0.0,
+    "region_month_sum_abs_diff": 0.0,
+    "revenue_minus_cost_abs_diff": 0.0
+  },
+  "lsm": {
+    "polyfit_max_abs_diff": 4.435e-09,
+    "synthetic": {
+      "true_coeffs": [
+        1000.0,
+        600.0,
+        -400.0,
+        300.0
+      ],
+      "noise_sigma": 100.0,
+      "estimated_coeffs": [
+        994.719,
+        617.101,
+        -386.924,
+        282.005
+      ],
+      "rel_error_pct": [
+        0.528,
+        2.85,
+        3.269,
+        5.998
+      ],
+      "residual_std": 93.824
+    }
+  }
+}

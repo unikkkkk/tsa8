@@ -1,0 +1,61 @@
+{
+  "parsing": {
+    "raw_rows": 27798,
+    "stop_rows": 1,
+    "rows": 27797,
+    "unmapped_rows": 0,
+    "region_directory": 199
+  },
+  "period": [
+    "2021-01-01",
+    "2021-12-31"
+  ],
+  "days": 365,
+  "rows_per_day": {
+    "mean": 76.16,
+    "min": 4,
+    "max": 146
+  },
+  "stores": 199,
+  "stores_by_region": {
+    "Днепро-Слобідський": 60,
+    "Західний": 49,
+    "Південний": 25,
+    "Схід": 18,
+    "Центральний": 47
+  },
+  "returns_rows": 91,
+  "loss_rows": 5224,
+  "qty_3sigma_limit": 5.691,
+  "qty_outliers": 236,
+  "fields": {
+    "qty": {
+      "mean": 1.5498,
+      "var": 1.9053,
+      "std": 1.3803,
+      "min": -2.0,
+      "max": 107.0
+    },
+    "unit_cost": {
+      "mean": 67.3557,
+      "var": 516.4454,
+      "std": 22.7254,
+      "min": 7.2508,
+      "max": 363.7716
+    },
+    "unit_price": {
+      "mean": 76.7164,
+      "var": 726.5689,
+      "std": 26.9549,
+      "min": 7.7409,
+      "max": 382.6043
+    }
+  },
+  "totals": {
+    "revenue": 3268657.418,
+    "cost": 2895706.42,
+    "profit": 372950.998,
+    "margin_pct": 11.41,
+    "profitability_pct": 12.879
+  }
+}

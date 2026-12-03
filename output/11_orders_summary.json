@@ -1,0 +1,192 @@
+{
+  "sheet_title": "Order Details for January 2021",
+  "orders": 15,
+  "period": [
+    "2015-01-03",
+    "2015-01-29"
+  ],
+  "order_days": 9,
+  "revenue_check_max": 0.0,
+  "ship_lag_days": [
+    2
+  ],
+  "revenue_total": 19072.2,
+  "qty_total": 925,
+  "fee_total": 1878.87,
+  "revenue_order": {
+    "mean": 1271.48,
+    "median": 878.15,
+    "std": 1167.98,
+    "min": 38.5,
+    "max": 4717.0
+  },
+  "fee_ratio_pct": {
+    "mean": 9.993,
+    "min": 9.5,
+    "max": 10.5
+  },
+  "groups": {
+    "region": {
+      "East": {
+        "orders": 5,
+        "qty": 347,
+        "revenue": 7904.2,
+        "share_pct": 41.44
+      },
+      "West": {
+        "orders": 6,
+        "qty": 406,
+        "revenue": 6409.15,
+        "share_pct": 33.6
+      },
+      "South": {
+        "orders": 1,
+        "qty": 55,
+        "revenue": 2530.0,
+        "share_pct": 13.27
+      },
+      "North": {
+        "orders": 3,
+        "qty": 117,
+        "revenue": 2228.85,
+        "share_pct": 11.69
+      }
+    },
+    "category": {
+      "Dried Fruit & Nuts": {
+        "orders": 4,
+        "qty": 216,
+        "revenue": 6990.0,
+        "share_pct": 36.65
+      },
+      "Beverages": {
+        "orders": 5,
+        "qty": 319,
+        "revenue": 6967.1,
+        "share_pct": 36.53
+      },
+      "Candy": {
+        "orders": 2,
+        "qty": 141,
+        "revenue": 1797.75,
+        "share_pct": 9.43
+      },
+      "Sauces": {
+        "orders": 1,
+        "qty": 32,
+        "revenue": 1280.0,
+        "share_pct": 6.71
+      },
+      "Baked Goods & Mixes": {
+        "orders": 2,
+        "qty": 126,
+        "revenue": 1159.2,
+        "share_pct": 6.08
+      },
+      "Soups": {
+        "orders": 1,
+        "qty": 91,
+        "revenue": 878.15,
+        "share_pct": 4.6
+      }
+    },
+    "salesperson": {
+      "Andrew Cencini": {
+        "orders": 4,
+        "qty": 257,
+        "revenue": 7635.1,
+        "share_pct": 40.03
+      },
+      "Mariya Sergienko": {
+        "orders": 5,
+        "qty": 312,
+        "revenue": 5210.65,
+        "share_pct": 27.32
+      },
+      "Anne Larsen": {
+        "orders": 1,
+        "qty": 55,
+        "revenue": 2530.0,
+        "share_pct": 13.27
+      },
+      "Michael Neipper": {
+        "orders": 1,
+        "qty": 32,
+        "revenue": 1280.0,
+        "share_pct": 6.71
+      },
+      "Jan Kotas": {
+        "orders": 1,
+        "qty": 94,
+        "revenue": 1198.5,
+        "share_pct": 6.28
+      },
+      "Nancy Freehafer": {
+        "orders": 2,
+        "qty": 85,
+        "revenue": 948.85,
+        "share_pct": 4.98
+      },
+      "Laura Giussani": {
+        "orders": 1,
+        "qty": 90,
+        "revenue": 269.1,
+        "share_pct": 1.41
+      }
+    },
+    "payment": {
+      "Credit Card": {
+        "orders": 8,
+        "qty": 454,
+        "revenue": 12206.2,
+        "share_pct": 64.0
+      },
+      "Check": {
+        "orders": 6,
+        "qty": 380,
+        "revenue": 5987.85,
+        "share_pct": 31.4
+      },
+      "Cash": {
+        "orders": 1,
+        "qty": 91,
+        "revenue": 878.15,
+        "share_pct": 4.6
+      }
+    },
+    "shipper": {
+      "Shipping Company B": {
+        "orders": 8,
+        "qty": 528,
+        "revenue": 7958.25,
+        "share_pct": 41.73
+      },
+      "Shipping Company A": {
+        "orders": 3,
+        "qty": 169,
+        "revenue": 6825.5,
+        "share_pct": 35.79
+      },
+      "Shipping Company C": {
+        "orders": 4,
+        "qty": 228,
+        "revenue": 4288.45,
+        "share_pct": 22.49
+      }
+    }
+  },
+  "cumulative_trend": {
+    "intercept": 5052.93,
+    "slope_per_day": 468.12,
+    "r2": 0.7438,
+    "days": 31,
+    "trend_end": 19564.74
+  },
+  "fee_model": {
+    "b0": 3.992,
+    "b1": 0.095374,
+    "r2": 0.998756,
+    "residual_std": 3.9319,
+    "residual_max": 7.7125
+  }
+}
